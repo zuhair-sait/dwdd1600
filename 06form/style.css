@@ -1,289 +1,191 @@
 
-/* Trading Academy - Module 6 Website Styling */
-
 :root {
     --bg: #0c1118;
     --panel: #141e27;
     --panel2: #1c2a35;
-    --line: #3a4e58;
+    --border: #3a4e58;
     --ink: #f0f7f5;
     --muted: #c2d0cf;
-    --green: #60e9b4;
+    --accent: #60e9b4;
 }
 
 * {
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     margin: 0;
     background: var(--bg);
     color: var(--ink);
-    font: 16px/1.65 "Segoe UI", Arial, sans-serif;
+    font: 400 16px/1.7 "Roboto Slab", Georgia, serif;
 }
 
-/* Header */
+a {
+    color: var(--accent);
+}
+
+a:hover,
+a:focus-visible {
+    color: #b1ffe0;
+}
 
 header {
-    padding: 26px max(20px, calc((100% - 1080px)/2));
     background: var(--panel);
-    border-bottom: 1px solid var(--line);
+    padding: 1.6rem max(1.25rem, calc((100% - 1120px) / 2));
+    border-bottom: 1px solid var(--border);
 }
 
 header span {
     display: block;
     font-size: 1.8rem;
-    font-weight: 800;
-    letter-spacing: .035em;
-    color: var(--ink);
+    font-weight: 700;
+    color: var(--accent);
 }
 
 header p {
-    margin: 3px 0 0;
-    color: var(--green);
-    font-size: .82rem;
-    letter-spacing: .07em;
+    margin: 0.1rem 0 0;
+    color: var(--muted);
 }
 
-/* Navigation */
-
 nav {
-    background: #101923;
-    border-bottom: 1px solid var(--line);
+    background: var(--panel2);
+    border-bottom: 1px solid var(--border);
 }
 
 nav ul {
-    max-width: 1120px;
-    margin: auto;
-    padding: 0 20px;
-    list-style: none;
     display: flex;
     flex-wrap: wrap;
+    gap: 0.25rem;
+    list-style: none;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 0.75rem;
 }
 
-nav a {
+nav li a {
     display: block;
-    padding: 17px 18px;
-    color: var(--muted);
-    text-decoration: none;
-    font-weight: 700;
-    font-size: .9rem;
-    border-bottom: 3px solid transparent;
-}
-
-nav li.active a {
-    color: var(--green);
-    border-bottom-color: var(--green);
-}
-
-nav a:hover {
+    padding: 1rem 0.85rem;
     color: var(--ink);
-    background: var(--panel2);
+    text-decoration: none;
 }
 
-/* Main Content */
+nav li.active a,
+nav a[aria-current="page"] {
+    color: var(--accent);
+    border-bottom: 3px solid var(--accent);
+}
 
 main {
     max-width: 1120px;
-    padding: 38px 20px 85px;
-    margin: auto;
-    display: flow-root;
+    margin: 0 auto;
+    padding: 2.4rem 1.25rem 4rem;
+    min-height: 60vh;
 }
 
-main h1 {
-    font-size: clamp(2.2rem, 5vw, 3.7rem);
-    line-height: 1.14;
-    letter-spacing: -.04em;
-    margin: 12px 0 28px;
+h1,
+h2,
+h3 {
+    color: var(--accent);
+    line-height: 1.3;
+}
+
+h1 {
+    font-size: clamp(1.9rem, 4vw, 2.6rem);
+    margin: 0 0 1.1rem;
+}
+
+h2 {
+    margin-top: 2rem;
+}
+
+p,
+li,
+dd {
     color: var(--ink);
-}
-
-main h1::after {
-    content: "";
-    display: block;
-    width: 78px;
-    height: 4px;
-    margin-top: 20px;
-    background: var(--green);
-}
-
-main h2 {
-    margin: 35px 0 12px;
-    font-size: 1.5rem;
-    color: var(--green);
-}
-
-main p,
-main li,
-main dd {
-    color: var(--muted);
 }
 
 main p {
-    max-width: 850px;
+    max-width: 80ch;
 }
 
-main strong {
-    color: var(--ink);
-}
-
-main a {
-    color: var(--green);
-}
-
-main a:hover {
-    color: #a4ffda;
-}
-
-/* Lists */
-
-main ul,
-main ol {
-    background: var(--panel);
-    border: 1px solid var(--line);
-    border-radius: 8px;
-    padding: 18px 22px 18px 44px;
-    max-width: 850px;
-}
-
-main li {
-    padding: 3px 0;
-}
-
-main li::marker {
-    color: var(--green);
-}
-
-main dl {
-    background: var(--panel);
-    border-left: 3px solid var(--green);
-    border-radius: 7px;
-    padding: 20px;
-    max-width: 850px;
-}
-
-main dt {
-    color: var(--green);
-    font-weight: 700;
-    margin-top: 12px;
-}
-
-main dd {
-    margin: 0 0 10px 15px;
-}
-
-main address {
-    padding: 18px;
-    background: var(--panel);
-    border: 1px solid var(--line);
-    border-radius: 8px;
-    font-style: normal;
-    width: max-content;
+img {
     max-width: 100%;
-}
-
-/* Homepage Image */
-
-figure.wrapped {
-    float: right;
-    width: 40%;
-    margin: 0 0 18px 25px;
-}
-
-figure.wrapped img {
-    display: block;
-    width: 100%;
     height: auto;
-    border-radius: 8px;
+    border-radius: 12px;
 }
 
-figure.wrapped figcaption,
-div.gallery figcaption {
+figure {
+    margin: 1rem 0;
+}
+
+figcaption {
     color: var(--muted);
-    text-align: center;
-    font-size: .8rem;
-    padding: 8px 0;
+    font-size: 0.9rem;
 }
 
-/* Trading Gallery */
+.wrapped {
+    float: right;
+    width: min(42%, 430px);
+    margin: 0 0 1.4rem 2rem;
+}
 
-div.gallery {
+.gallery {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 18px;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.25rem;
 }
 
-div.gallery figure {
+.gallery figure {
     margin: 0;
-    padding: 10px;
-    border: 1px solid var(--line);
+    padding: 0.8rem;
     background: var(--panel);
-    border-radius: 8px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
 }
 
-div.gallery img {
+.gallery img {
     display: block;
     width: 100%;
-    height: auto;
-    border-radius: 5px;
 }
-
-/* Assessment Page */
 
 .assessment-page {
-    max-width: 920px;
+    max-width: 900px;
 }
 
-.assessment-page > p {
-    max-width: 780px;
+.required-note,
+.section-intro {
+    color: var(--muted);
 }
-
-.required-note {
-    color: var(--green);
-    font-weight: 700;
-}
-
-/* Form */
 
 .assessment-form {
-    max-width: 780px;
-    margin: 28px 0;
+    margin-top: 1.5rem;
 }
 
 .assessment-form fieldset {
-    min-width: 0;
+    margin: 0 0 1.7rem;
+    padding: 1.6rem;
     background: var(--panel);
-    border: 1px solid var(--line);
-    border-left: 5px solid var(--green);
-    border-radius: 9px;
-    padding: 28px;
-    margin: 0 0 28px;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 14px;
+    min-width: 0;
 }
 
 .assessment-form legend {
-    padding: 7px 12px;
-    background: var(--bg);
-    border-radius: 4px;
-    color: var(--green);
-    font-size: .9rem;
-    font-weight: 800;
-    letter-spacing: .09em;
-}
-
-.assessment-form .section-intro,
-.assessment-form .question {
-    margin: 0 0 20px;
-    color: var(--ink);
+    padding: 0 0.55rem;
+    font-size: 1.12rem;
     font-weight: 700;
+    color: var(--accent);
 }
-
-/* Text, Email, Phone, Dropdown, and Textarea */
 
 .assessment-form .field-label {
     display: block;
-    margin: 18px 0 22px;
-    color: var(--ink);
-    font-weight: 700;
+    margin: 1rem 0;
+    font-weight: 600;
 }
 
 .assessment-form input[type="text"],
@@ -293,143 +195,107 @@ div.gallery img {
 .assessment-form textarea {
     display: block;
     width: 100%;
-    max-width: 620px;
-    margin-top: 7px;
-    padding: 13px 15px;
-    border: 1px solid #81929d;
-    border-radius: 6px;
+    margin-top: 0.4rem;
+    padding: 0.8rem 0.9rem;
+    border: 1px solid #6b8590;
+    border-radius: 9px;
     background: var(--panel2);
     color: var(--ink);
     font: inherit;
-    font-weight: 400;
 }
 
 .assessment-form input::placeholder,
 .assessment-form textarea::placeholder {
-    color: #c3d0d2;
+    color: #b4c5c8;
     opacity: 1;
 }
 
 .assessment-form select option {
-    color: var(--ink);
-    background: var(--panel2);
-}
-
-/* Radio Buttons and Checkboxes */
-
-.assessment-form .choice-list {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-}
-
-.assessment-form .choice-list label {
-    display: flex;
-    align-items: flex-start;
-    gap: 12px;
-    padding: 13px 15px;
-    border: 1px solid var(--line);
-    border-radius: 7px;
     background: var(--panel2);
     color: var(--ink);
-    cursor: pointer;
-    line-height: 1.5;
-}
-
-.assessment-form .choice-list label:hover {
-    border-color: var(--green);
-}
-
-.assessment-form .choice-list input {
-    margin: 4px 0 0;
-    width: 18px;
-    height: 18px;
-    flex-shrink: 0;
-    accent-color: var(--green);
-}
-
-/* Textarea */
-
-.assessment-form textarea {
-    min-height: 145px;
-    resize: vertical;
-}
-
-/* Submit Button */
-
-.assessment-form input[type="submit"] {
-    display: inline-block;
-    border: 2px solid var(--green);
-    border-radius: 7px;
-    padding: 14px 25px;
-    background: var(--green);
-    color: #0c2720;
-    font: inherit;
-    font-weight: 800;
-    cursor: pointer;
-}
-
-.assessment-form input[type="submit"]:hover {
-    background: #a4ffda;
-    border-color: #a4ffda;
 }
 
 .assessment-form input:focus-visible,
-.assessment-form select:focus-visible,
-.assessment-form textarea:focus-visible {
-    outline: 3px solid var(--green);
-    outline-offset: 3px;
+.assessment-form textarea:focus-visible,
+.assessment-form select:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
 }
 
-/* Thank You Page */
+.assessment-form .question {
+    font-weight: 700;
+    margin: 1rem 0 0.6rem;
+}
+
+.choice-list {
+    display: grid;
+    gap: 0.65rem;
+    margin: 0.8rem 0 1.3rem;
+}
+
+.choice-list label {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    padding: 0.75rem 0.85rem;
+    border: 1px solid var(--border);
+    background: var(--panel2);
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.choice-list input {
+    flex: none;
+    width: 1.1rem;
+    height: 1.1rem;
+    margin: 0.35rem 0 0;
+    accent-color: var(--accent);
+}
+
+.assessment-submit {
+    display: inline-block;
+    padding: 0.9rem 1.6rem;
+    border: 2px solid var(--accent);
+    border-radius: 10px;
+    background: var(--accent);
+    color: #10221d;
+    font: 700 1rem "Roboto Slab", Georgia, serif;
+    cursor: pointer;
+}
+
+.assessment-submit:hover {
+    background: #b1ffe0;
+}
 
 .confirmation {
-    max-width: 700px;
-    padding: 40px 0;
+    padding-top: 4rem;
 }
-
-/* Footer */
 
 footer {
     clear: both;
-    padding: 25px 20px;
+    border-top: 1px solid var(--border);
     background: var(--panel);
-    border-top: 1px solid var(--line);
+    padding: 1.5rem;
     text-align: center;
 }
 
 footer p {
-    margin: 0;
-    font-size: .85rem;
     color: var(--muted);
-    letter-spacing: .05em;
+    margin: 0;
 }
 
-/* Mobile Layout */
-
 @media (max-width: 700px) {
-    nav a {
-        padding: 12px;
-        font-size: .8rem;
-    }
-
-    div.gallery {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    figure.wrapped {
+    .wrapped {
         float: none;
         width: 100%;
-        margin: 0 0 20px;
+        margin: 1rem 0;
     }
 
     .assessment-form fieldset {
-        padding: 18px;
+        padding: 1rem;
     }
-}
 
-@media (max-width: 460px) {
-    div.gallery {
-        grid-template-columns: 1fr;
+    nav li a {
+        padding: 0.75rem 0.55rem;
     }
 }
