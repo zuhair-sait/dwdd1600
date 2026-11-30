@@ -1,0 +1,435 @@
+
+/* Trading Academy - Module 6 Website Styling */
+
+:root {
+    --bg: #0c1118;
+    --panel: #141e27;
+    --panel2: #1c2a35;
+    --line: #3a4e58;
+    --ink: #f0f7f5;
+    --muted: #c2d0cf;
+    --green: #60e9b4;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.65 "Segoe UI", Arial, sans-serif;
+}
+
+/* Header */
+
+header {
+    padding: 26px max(20px, calc((100% - 1080px)/2));
+    background: var(--panel);
+    border-bottom: 1px solid var(--line);
+}
+
+header span {
+    display: block;
+    font-size: 1.8rem;
+    font-weight: 800;
+    letter-spacing: .035em;
+    color: var(--ink);
+}
+
+header p {
+    margin: 3px 0 0;
+    color: var(--green);
+    font-size: .82rem;
+    letter-spacing: .07em;
+}
+
+/* Navigation */
+
+nav {
+    background: #101923;
+    border-bottom: 1px solid var(--line);
+}
+
+nav ul {
+    max-width: 1120px;
+    margin: auto;
+    padding: 0 20px;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+nav a {
+    display: block;
+    padding: 17px 18px;
+    color: var(--muted);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: .9rem;
+    border-bottom: 3px solid transparent;
+}
+
+nav li.active a {
+    color: var(--green);
+    border-bottom-color: var(--green);
+}
+
+nav a:hover {
+    color: var(--ink);
+    background: var(--panel2);
+}
+
+/* Main Content */
+
+main {
+    max-width: 1120px;
+    padding: 38px 20px 85px;
+    margin: auto;
+    display: flow-root;
+}
+
+main h1 {
+    font-size: clamp(2.2rem, 5vw, 3.7rem);
+    line-height: 1.14;
+    letter-spacing: -.04em;
+    margin: 12px 0 28px;
+    color: var(--ink);
+}
+
+main h1::after {
+    content: "";
+    display: block;
+    width: 78px;
+    height: 4px;
+    margin-top: 20px;
+    background: var(--green);
+}
+
+main h2 {
+    margin: 35px 0 12px;
+    font-size: 1.5rem;
+    color: var(--green);
+}
+
+main p,
+main li,
+main dd {
+    color: var(--muted);
+}
+
+main p {
+    max-width: 850px;
+}
+
+main strong {
+    color: var(--ink);
+}
+
+main a {
+    color: var(--green);
+}
+
+main a:hover {
+    color: #a4ffda;
+}
+
+/* Lists */
+
+main ul,
+main ol {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 18px 22px 18px 44px;
+    max-width: 850px;
+}
+
+main li {
+    padding: 3px 0;
+}
+
+main li::marker {
+    color: var(--green);
+}
+
+main dl {
+    background: var(--panel);
+    border-left: 3px solid var(--green);
+    border-radius: 7px;
+    padding: 20px;
+    max-width: 850px;
+}
+
+main dt {
+    color: var(--green);
+    font-weight: 700;
+    margin-top: 12px;
+}
+
+main dd {
+    margin: 0 0 10px 15px;
+}
+
+main address {
+    padding: 18px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    font-style: normal;
+    width: max-content;
+    max-width: 100%;
+}
+
+/* Homepage Image */
+
+figure.wrapped {
+    float: right;
+    width: 40%;
+    margin: 0 0 18px 25px;
+}
+
+figure.wrapped img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+figure.wrapped figcaption,
+div.gallery figcaption {
+    color: var(--muted);
+    text-align: center;
+    font-size: .8rem;
+    padding: 8px 0;
+}
+
+/* Trading Gallery */
+
+div.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+div.gallery figure {
+    margin: 0;
+    padding: 10px;
+    border: 1px solid var(--line);
+    background: var(--panel);
+    border-radius: 8px;
+}
+
+div.gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+/* Assessment Page */
+
+.assessment-page {
+    max-width: 920px;
+}
+
+.assessment-page > p {
+    max-width: 780px;
+}
+
+.required-note {
+    color: var(--green);
+    font-weight: 700;
+}
+
+/* Form */
+
+.assessment-form {
+    max-width: 780px;
+    margin: 28px 0;
+}
+
+.assessment-form fieldset {
+    min-width: 0;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-left: 5px solid var(--green);
+    border-radius: 9px;
+    padding: 28px;
+    margin: 0 0 28px;
+}
+
+.assessment-form legend {
+    padding: 7px 12px;
+    background: var(--bg);
+    border-radius: 4px;
+    color: var(--green);
+    font-size: .9rem;
+    font-weight: 800;
+    letter-spacing: .09em;
+}
+
+.assessment-form .section-intro,
+.assessment-form .question {
+    margin: 0 0 20px;
+    color: var(--ink);
+    font-weight: 700;
+}
+
+/* Text, Email, Phone, Dropdown, and Textarea */
+
+.assessment-form .field-label {
+    display: block;
+    margin: 18px 0 22px;
+    color: var(--ink);
+    font-weight: 700;
+}
+
+.assessment-form input[type="text"],
+.assessment-form input[type="email"],
+.assessment-form input[type="tel"],
+.assessment-form select,
+.assessment-form textarea {
+    display: block;
+    width: 100%;
+    max-width: 620px;
+    margin-top: 7px;
+    padding: 13px 15px;
+    border: 1px solid #81929d;
+    border-radius: 6px;
+    background: var(--panel2);
+    color: var(--ink);
+    font: inherit;
+    font-weight: 400;
+}
+
+.assessment-form input::placeholder,
+.assessment-form textarea::placeholder {
+    color: #c3d0d2;
+    opacity: 1;
+}
+
+.assessment-form select option {
+    color: var(--ink);
+    background: var(--panel2);
+}
+
+/* Radio Buttons and Checkboxes */
+
+.assessment-form .choice-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.assessment-form .choice-list label {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 13px 15px;
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    background: var(--panel2);
+    color: var(--ink);
+    cursor: pointer;
+    line-height: 1.5;
+}
+
+.assessment-form .choice-list label:hover {
+    border-color: var(--green);
+}
+
+.assessment-form .choice-list input {
+    margin: 4px 0 0;
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    accent-color: var(--green);
+}
+
+/* Textarea */
+
+.assessment-form textarea {
+    min-height: 145px;
+    resize: vertical;
+}
+
+/* Submit Button */
+
+.assessment-form input[type="submit"] {
+    display: inline-block;
+    border: 2px solid var(--green);
+    border-radius: 7px;
+    padding: 14px 25px;
+    background: var(--green);
+    color: #0c2720;
+    font: inherit;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.assessment-form input[type="submit"]:hover {
+    background: #a4ffda;
+    border-color: #a4ffda;
+}
+
+.assessment-form input:focus-visible,
+.assessment-form select:focus-visible,
+.assessment-form textarea:focus-visible {
+    outline: 3px solid var(--green);
+    outline-offset: 3px;
+}
+
+/* Thank You Page */
+
+.confirmation {
+    max-width: 700px;
+    padding: 40px 0;
+}
+
+/* Footer */
+
+footer {
+    clear: both;
+    padding: 25px 20px;
+    background: var(--panel);
+    border-top: 1px solid var(--line);
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+    font-size: .85rem;
+    color: var(--muted);
+    letter-spacing: .05em;
+}
+
+/* Mobile Layout */
+
+@media (max-width: 700px) {
+    nav a {
+        padding: 12px;
+        font-size: .8rem;
+    }
+
+    div.gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    figure.wrapped {
+        float: none;
+        width: 100%;
+        margin: 0 0 20px;
+    }
+
+    .assessment-form fieldset {
+        padding: 18px;
+    }
+}
+
+@media (max-width: 460px) {
+    div.gallery {
+        grid-template-columns: 1fr;
+    }
+}
