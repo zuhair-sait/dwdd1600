@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Azure Escapes to inquire about luxury vacations, tropical destinations, and travel packages.">
+  <title>Contact Us | Azure Escapes</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">AZURE <span>ESCAPES</span></a>
+
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="video.html">Video</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a class="active" aria-current="page" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-heading">
+      <div class="container">
+        <p class="eyebrow">START YOUR JOURNEY</p>
+        <h1>Let's Plan Your Escape</h1>
+        <p>
+          Tell us about your dream vacation and explore
+          the possibilities for your next getaway.
+        </p>
+      </div>
+    </section>
+
+    <section class="section container contact-layout">
+
+      <div class="contact-intro">
+        <p class="eyebrow dark">GET IN TOUCH</p>
+        <h2>Your Next Adventure Starts Here</h2>
+
+        <p>
+          Whether you're dreaming of a peaceful island retreat,
+          a luxury resort, or an unforgettable coastal getaway,
+          we'd love to hear what you have in mind.
+        </p>
+
+        <p>
+          Complete the vacation inquiry form to share your
+          destination preferences, travel interests, and
+          any special requests.
+        </p>
+
+        <div class="contact-highlight">
+          <h3>Explore Your Options</h3>
+          <p>
+            Discover tropical destinations, luxury accommodations,
+            and memorable experiences designed around your
+            travel interests.
+          </p>
+        </div>
+      </div>
+
+      <div class="contact-form-card">
+        <h2>Vacation Inquiry</h2>
+        <p class="form-intro">
+          Please complete the form below. Fields marked
+          with an asterisk (*) are required.
+        </p>
+
+        <form action="thanks.html" method="get">
+
+          <fieldset>
+            <legend>Personal Information</legend>
+
+            <div class="form-group">
+              <label for="full-name">Full Name *</label>
+              <input
+                type="text"
+                id="full-name"
+                name="full-name"
+                placeholder="Enter your full name"
+                autocomplete="name"
+                required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email address"
+                autocomplete="email"
+                required>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="Enter your phone number"
+                autocomplete="tel">
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Vacation Preferences</legend>
+
+            <div class="form-group">
+              <label for="destination">Preferred Destination *</label>
+              <select id="destination" name="destination" required>
+                <option value="">Select a destination</option>
+                <option value="maldives">Maldives</option>
+                <option value="bali">Bali, Indonesia</option>
+                <option value="bora-bora">Bora Bora</option>
+                <option value="santorini">Santorini, Greece</option>
+                <option value="phuket">Phuket, Thailand</option>
+                <option value="dubai">Dubai, UAE</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <p class="field-label">Preferred Vacation Style *</p>
+
+              <div class="choice-group">
+                <label class="choice-label">
+                  <input
+                    type="radio"
+                    name="vacation-style"
+                    value="relaxation"
+                    required>
+                  Relaxation
+                </label>
+
+                <label class="choice-label">
+                  <input
+                    type="radio"
+                    name="vacation-style"
+                    value="adventure">
+                  Adventure
+                </label>
+
+                <label class="choice-label">
+                  <input
+                    type="radio"
+                    name="vacation-style"
+                    value="luxury">
+                  Luxury Experience
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <p class="field-label">Travel Interests</p>
+
+              <div class="choice-group">
+                <label class="choice-label">
+                  <input type="checkbox" name="interests" value="beaches">
+                  Beaches
+                </label>
+
+                <label class="choice-label">
+                  <input type="checkbox" name="interests" value="sightseeing">
+                  Sightseeing
+                </label>
+
+                <label class="choice-label">
+                  <input type="checkbox" name="interests" value="resorts">
+                  Luxury Resorts
+                </label>
+
+                <label class="choice-label">
+                  <input type="checkbox" name="interests" value="activities">
+                  Outdoor Activities
+                </label>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Additional Details</legend>
+
+            <div class="form-group">
+              <label for="travel-date">Preferred Travel Date</label>
+              <input
+                type="date"
+                id="travel-date"
+                name="travel-date">
+            </div>
+
+            <div class="form-group">
+              <label for="comments">Comments or Special Requests</label>
+              <textarea
+                id="comments"
+                name="comments"
+                rows="7"
+                placeholder="Tell us more about your ideal vacation..."></textarea>
+            </div>
+          </fieldset>
+
+          <button class="form-submit" type="submit">
+            Submit Inquiry
+          </button>
+
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>AZURE ESCAPES</span>
+      <p>&copy; 2026 Azure Escapes. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
