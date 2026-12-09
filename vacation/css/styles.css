@@ -1,0 +1,165 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: 'Roboto Slab', serif;
+    background-color: #fffdf6;
+    color: #333;
+}
+header {
+    background: linear-gradient(#f4ebd9, #fffdf6);
+    padding: 2rem;
+    color: #174f55;
+    text-align: center;
+}
+header span {
+    font-size: 2rem;
+    font-weight: 700;
+}
+header p {
+    margin: .5rem 0;
+}
+nav, footer {
+    background-color: #174f55;
+    color: white;
+}
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+nav a {
+    display: block;
+    padding: 1rem;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+}
+nav .active a, nav a:hover {
+    background-color: #f4ebd9;
+    color: #174f55;
+}
+main {
+    max-width: 75rem;
+    margin: 0 auto;
+    padding: 1rem 2vw 2rem;
+}
+h1, h2, main a, legend {
+    color: #174f55;
+}
+p {
+    line-height: 150%;
+}
+img {
+    max-width: 100%;
+    border-radius: 6px;
+}
+.intro {
+    overflow: hidden;
+    margin-bottom: 2rem;
+}
+.intro img {
+    float: left;
+    width: 55%;
+    margin: 0 2rem 1rem 0;
+}
+.button, input[type="submit"] {
+    display: inline-block;
+    background-color: #174f55;
+    color: white;
+    padding: .8rem 1rem;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    font-family: inherit;
+}
+.featured, .gallery, .packages, .contact {
+    display: flex;
+    flex-wrap: wrap;
+}
+figure, .packages section {
+    border: 1px solid #d4c6a7;
+    border-radius: 6px;
+    box-shadow: 0 2px 5px #ccc;
+    margin: 1%;
+    padding: 1rem;
+    background-color: white;
+}
+.featured figure, .packages section {
+    width: 31%;
+}
+.gallery figure {
+    width: 48%;
+}
+figure img, .packages img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+figcaption, .video {
+    text-align: center;
+}
+iframe {
+    width: 100%;
+    aspect-ratio: 16/9;
+    border: 0;
+}
+.price {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #174f55;
+}
+form {
+    width: 60%;
+}
+aside {
+    width: 35%;
+    margin-left: 5%;
+}
+fieldset {
+    border: 1px solid #d4c6a7;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+    background-color: #f4ebd9;
+}
+form label {
+    display: block;
+    margin-bottom: 1rem;
+}
+input[type="text"], input[type="email"], select, textarea {
+    display: block;
+    width: 100%;
+    padding: .7rem;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    font-family: inherit;
+}
+footer {
+    text-align: center;
+    padding: 1rem;
+    clear: both;
+}
+@media only screen and (max-width: 600px) {
+    nav li {
+        padding: .3rem;
+    }
+    nav a {
+        border: 1px solid white;
+        border-radius: 6px;
+    }
+    .featured figure, .gallery figure, .packages section {
+        width: 98%;
+    }
+    .intro img, form, aside {
+        float: none;
+        width: 100%;
+        margin: 0 0 1rem;
+    }
+}
+@media only screen and (min-width: 601px) {
+    nav ul {
+        display: flex;
+        justify-content: center;
+    }
+}
