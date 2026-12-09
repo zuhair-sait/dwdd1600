@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Paradise Travels | Contact</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <span>Paradise Travels</span>
+        <p>Find your next vacation</p>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="video.html">Video</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li class="active"><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h1>Contact</h1>
+        <p>Fill out the form to request more vacation information.</p>
+        <div class="contact">
+            <form action="thanks.html" method="get">
+                <fieldset>
+                    <legend>Your Information</legend>
+                    <label>First Name*<input type="text" name="fname" required></label>
+                    <label>Last Name*<input type="text" name="lname" required></label>
+                    <label>City<input type="text" name="city"></label>
+                    <label>Email*<input type="email" name="email" required></label>
+                </fieldset>
+                <fieldset>
+                    <legend>Trip Information</legend>
+                    <label>Destination*
+                        <select name="destination" required>
+                            <option value="">Please Select</option>
+                            <option value="maldives">Maldives</option>
+                            <option value="bali">Bali</option>
+                            <option value="borabora">Bora Bora</option>
+                            <option value="santorini">Santorini</option>
+                            <option value="phuket">Phuket</option>
+                            <option value="dubai">Dubai</option>
+                        </select>
+                    </label>
+                    <p>Vacation Type*</p>
+                    <label><input type="radio" name="trip" value="family" required> Family</label>
+                    <label><input type="radio" name="trip" value="couple"> Couple</label>
+                    <label><input type="radio" name="trip" value="solo"> Solo</label>
+                    <label>Comments<textarea name="comments" rows="6"></textarea></label>
+                </fieldset>
+                <input type="submit" value="Request Information">
+            </form>
+            <aside>
+                <img src="images/borabora.jpg" alt="Bora Bora">
+                <h2>Planning a Trip?</h2>
+                <p>Tell us where you want to go and what type of vacation interests you.</p>
+            </aside>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2026 Paradise Travels</p>
+    </footer>
+</body>
+</html>
